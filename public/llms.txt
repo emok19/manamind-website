@@ -43,11 +43,13 @@
 
 - What is ManaMind? https://manamind.ai/blog/what-is-manamind
 - Why we built our own AI model to test games: https://manamind.ai/blog/why-we-built-a-game-native-ai-model
+- Built for games, looked after by ManaMind: HiveMind vs top frontier model: https://manamind.ai/blog/best-ai-model-for-game-qa
 
 ## Careers Pages
 
 - Careers overview: https://manamind.ai/careers
 - Founding AI Engineer: https://manamind.ai/careers/founding-ai-engineer
+- Founding Applied AI/Systems Engineer: https://manamind.ai/careers/founding-applied-ai-systems-engineer
 
 ## Contact And Media
 

@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 
 // Minimal markdown renderer for our own blog files: ## / ### headings, paragraphs,
 // "- " and "1. " lists, **bold**, *italic*, [links](/path) and standalone ![images](/path). Output is plain server-rendered HTML.
+// Images whose file name starts with "chart-" use the full article width so their labels stay readable.
 
 function inline(text: string, key: string): ReactNode[] {
   const out: ReactNode[] = [];
@@ -43,7 +44,7 @@ export function Markdown({ source }: { source: string }) {
           return (
             <figure key={key} className="py-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img[2]} alt={img[1]} loading="lazy" decoding="async" className="mx-auto w-full max-w-xl rounded-2xl border border-white/10" />
+              <img src={img[2]} alt={img[1]} loading="lazy" decoding="async" className={`mx-auto w-full rounded-2xl border border-white/10 ${/\/chart-[^/]*$/.test(img[2]) ? "" : "max-w-xl"}`} />
             </figure>
           );
         }
